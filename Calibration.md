@@ -19,7 +19,7 @@ Your camera may have a different name.  The C270 webcam I use shows up as a "UVC
 [[images/originalgrid.png]]
 
 6.  Count the number of grid lines from top to bottom and subtract 1.  For my oscilloscope, that's 7 lines from top to bottom.  Subtract 1, and that's 6.  Put that number in the "Vertical Divisions" field.
-7.  of grid lines from left to right and subtract 1.  For my oscilloscope, that's 9 lines from left to right.  Subtract 1, and that's 8.  Put that number in the "Horizontal Divisions" field.
+7.  Count the number of grid lines from left to right and subtract 1.  For my oscilloscope, that's 9 lines from left to right.  Subtract 1, and that's 8.  Put that number in the "Horizontal Divisions" field.
 8.  Use the mouse to move the cursors to mark the visible edges of the oscilloscope screen. The cursors are the triple blue lines.  Click inside the cursor and move the mouse - the cursor will follow.  There are two horizontal cursors and two vertical cursors.  There is also a horizontal cursor in grey.  One of the blue cursors will usually be hidden behind the grey cursor on start up.  Just move the grey one out of the way.  You only need the blue ones for the calibration.
 
 Marked screen edges:
