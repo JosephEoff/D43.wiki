@@ -1,5 +1,7 @@
 The D43 program only uses one set of cursors.  If you have a dual trace oscilloscope (as I do) then you can only make measurements on one channel at a time.
 
+The cursors have three lines.  Two intense lines on the outside, and a lighter line in the center.  Measurements are made on the center lines.
+
 You must manually set the "Timebase" and "Vertical deflection" settings in the D43 software to match the values selected on the switches of the oscilloscope - the software cannot read the switches.  Additionally, you must set the "Multiplier" selector.  My oscilloscope has the usual 1X and 10X, as well as an AC 100X that can be combined with the 1X and 10X settings.  Use only the multipliers that your oscilloscope really supports.
 
 The "Time," "Frequency," and "Vpp" readings are based off of the cursor positions only, and work at all times.
