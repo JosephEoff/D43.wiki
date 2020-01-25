@@ -20,7 +20,7 @@ There are various ways to install the required dependencies.  This description w
 -  Linux users can often install Python through the package manager.  It is recommended to use the Python package from your Linux distribution rather than installing a package from Python.org
 
 2.  **Install the required Python libraries**
-The required packages can be installed with the Python "pip" package manager.  Pip will install the Python libraries and any required binary packages for your operating system.  [Refer to the pip tutorial](https://packaging.python.org/tutorials/installing-packages/) for guidance on using pip.
+The required packages can be installed with the Python "pip" package manager.  Pip will install the Python libraries and any required binary packages for your operating system.  [Refer to the pip tutorial](https://packaging.python.org/tutorials/installing-packages/) for guidance on using pip.  I recommend installing the packages using an administrator account on your computer.
 
 Ideally, once Python is installed, you simply open a terminal window (also called a "command box" under Windows) and type in the commands given below.  If the pip commands don't work properly, refer to the tutorial to troubleshoot your setup.
 
