@@ -1,7 +1,7 @@
 HowTos for the Digital D43 oscilloscope camera software:
 
-    Setup
-    Calibration
-    Measurement
+1. [Installation](https://github.com/JosephEoff/D43/wiki/Installation)
+2. Calibration
+3. Measurement
 
 
