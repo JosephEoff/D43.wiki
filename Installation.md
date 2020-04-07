@@ -1,4 +1,4 @@
-There is (as of 25 January 2019) no installer for the Digital D43 software.  You will have to install its dependencies by hand.  
+There is (as of 25 January 2020) no installer for the Digital D43 software.  You will have to install its dependencies by hand.  
 
 If you would like to have an installer made or would like to help make an installer, please add a comment to the [existing issue on the D43 Github page.](https://github.com/JosephEoff/D43/issues/2)
 
