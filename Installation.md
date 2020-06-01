@@ -36,7 +36,7 @@ Installing PyQt5 will also install Qt5.
 
 - [Quantiphy](https://pypi.org/project/quantiphy/)
 
-pip install quantiphy
+`pip install quantiphy`
 
 - [OpenCV 2](https://pypi.org/project/opencv-python/)
 
