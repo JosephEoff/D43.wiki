@@ -1,6 +1,9 @@
-There is (as of 25 January 2020) no installer for the Digital D43 software.  You will have to install its dependencies by hand.  
+There is an [binary version](https://github.com/JosephEoff/D43/releases) available for the D43 software.
+- D43 - Linux version
+- D43.exe - Windows version
+- D43.zip - MacOS version
 
-If you would like to have an installer made or would like to help make an installer, please add a comment to the [existing issue on the D43 Github page.](https://github.com/JosephEoff/D43/issues/2)
+If you would like to install the software manually, use the following steps:
 
 ### Required software:
 
